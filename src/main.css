@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Kanit", sans-serif;
+}
+
+/* ✅ 保留 keyframes 在 @theme 中 */
+@theme {
+  @keyframes spin-slow {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+/* ✅ 把 class 放外面定义 */
+.animate-spin-slow {
+  animation: spin-slow 6s linear infinite;
+}
